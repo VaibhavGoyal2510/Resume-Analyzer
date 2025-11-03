@@ -1,0 +1,5 @@
+role,essential_skills
+machine learning engineer,"python, machine learning, numpy, pandas, tensorflow, pytorch"
+data analyst,"python, data analysis, pandas, sql, excel"
+backend developer,"python, flask, fastapi, mongodb, postgresql, docker"
+devops engineer,"linux, docker, kubernetes, aws, ci/cd"

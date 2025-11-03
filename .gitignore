@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+
+# FastAPI / Uvicorn
+*.log
+
+# Jupyter / Other Data Tools (if added later)
+.ipynb_checkpoints/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE Files
+.vscode/
+.idea/
+
+# Data & Model Artifacts (if added later)
+*.model
+*.bin
+*.pickle
+*.pkl
+
+# Uploaded files (if you allow resume uploads later)
+uploads/
